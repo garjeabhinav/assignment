@@ -1,0 +1,31 @@
+{
+    "single": {
+      "review_id": "R12345",
+      "date": "2025-08-25",
+      "rating": 3,
+      "text": "I love the discount program – saved 30%! However, the search is frustrating and results are irrelevant. They should add category filters and improve the algorithm."
+    },
+    "batch": {
+      "reviews": [
+        {
+          "review_id": "R67890",
+          "date": "2025-08-25",
+          "rating": 5,
+          "text": "Delivery was super fast and the rider was polite. The food was hot and fresh. Best experience so far!"
+        },
+        {
+          "review_id": "R24680",
+          "date": "2025-08-25",
+          "rating": 1,
+          "text": "My order arrived late and items were missing. I contacted support but got no response."
+        },
+        {
+          "review_id": "R13579",
+          "date": "2025-08-25",
+          "rating": 3,
+          "text": "The app UI looks good but is confusing to navigate. Please make the checkout process simpler."
+        }
+      ]
+    }
+  }
+  
